@@ -29,7 +29,8 @@ Building production AI systems across industries. Currently consulting for ViaLi
 ### Experience
 
 - **Senior AI Engineer** @ ViaLink — B2B automation platform (Kuwait)
-- **Founder** @ Promptiqa Labs — Solving Developers' pain points and consulting entreprises (Remote)
+- **Gen AI Instructor** @ Camb AI — training Canada based Media professionals in Gen AI
+- **Founder** @ Promptiqa Labs — Building Dev tools and consulting entreprises (Remote)
 - **Lead AI Engineer** @ MedMinded — NY healthcare startup (RAG over 4K+ medical pages, 99.9% uptime)
 - **NLP Engineer** @ BV Lab — Knowledge graphs for healthcare, finance, supply chain
 - **Open Source** @ Ivy/Unify — ML framework transpilation (NumPy, PyTorch, TensorFlow)

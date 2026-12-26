@@ -1,46 +1,42 @@
 # Asmaa Hadir
 
-**Healthcare AI Engineer** Based in Rabat, Morocco
+**Head of AI at Conncct · Founder of Promptiqa Labs · AI Engineering Consultant at Intersect AI**
 
----
+Based in Rabat, Morocco. I design and build AI systems that connect models to real data, tools and business workflows, with an emphasis on reliable execution, evaluation and traceability.
 
-### What I Build
+My current research interests are **agent evaluation, AI-native architecture, continual learning and AI in financial services**.
 
-[**MedVerify**](https://github.com/AsmaaMHadir/MedClaimsVerifier) — Medical claim verification API using a 2.4M+ relationship knowledge graph (PrimeKG/Neo4j) to validate drug-disease-symptom relationships extracted from clinical text.
+[Portfolio](https://promptiqalabs.com/) · [LinkedIn](https://www.linkedin.com/in/asmaa-hadir/) · [Email](mailto:asmaahadir@promptiqalabs.com)
 
-[**MedSnap**](https://github.com/AsmaaMHadir/MedSnap) — AI medication identifier that extracts drugs from pill bottle photos, detects interactions using FDA/PubMed data, and generates optimized daily schedules with plain-language explanations.
+## Selected technical projects
 
-[**RxNorm Health AI API**](https://github.com/AsmaaMHadir/Rxnorm-Mapper) — Drug data API providing extraction, interaction checking (222K+ interactions), classification, adverse events from FDA FAERS, and medication reconciliation for health AI applications.
+| Project | What it demonstrates |
+| --- | --- |
+| [**MedVerify**](https://github.com/AsmaaMHadir/MedClaimsVerifier) | Evidence-grounded medical claim verification with biomedical entity extraction, a knowledge graph and a runnable demo. [Evaluation](https://github.com/AsmaaMHadir/MedClaimsVerifier#evaluation). |
+| [**ProcessForge**](https://github.com/AsmaaMHadir/ProcessForge) | Policy-grounded procurement and internal request triage, with source citations and human review. |
+| [**Clina Receptionist**](https://github.com/AsmaaMHadir/Clina-Receptionist) | Voice-agent prototype for clinical intake, appointment scheduling and structured handoff. |
+| [**MedSnap**](https://github.com/AsmaaMHadir/MedSnap) | Medication-image extraction and reference-grounded drug information. |
+| [**RxNorm Mapper**](https://github.com/AsmaaMHadir/Rxnorm-Mapper) | Drug normalization, classification and reconciliation API. |
 
----
+Healthcare repositories are technical demonstrations, not clinically validated medical advice.
 
-### Tech Stack
+## What I work on
 
-**AI/LLM:** Claude API, OpenAI, LangChain, LlamaIndex, LangGraph, RAG Systems  
-**Databases:** Neo4j, PostgreSQL, Pinecone, pgvector  
-**Backend:** Python, FastAPI, Django  
-**Medical Standards:** SNOMED-CT, RxNorm, UMLS, FHIR  
-**Infrastructure:** AWS, Docker, Railway
+- **Conncct:** AI engineering for founder financial intelligence, capital readiness and investor discovery.
+- **Intersect AI:** production AI and software engineering for business workflow automation, data integrations and reliability.
+- **Promptiqa Labs:** verifiable AI systems across healthcare, insurance, financial services and enterprise operations.
+- **Research interests:** how agents interact with tools and policies, how to measure reliable decisions, and how to design agent-native systems that remain useful and safe as environments change.
 
----
+## Engineering toolkit
 
-### Experience
+**AI:** LLM orchestration, tool calling, RAG, MCP, knowledge graphs, agent evaluation, LangGraph, LangSmith, LangChain
 
-- **AI Specialist** @ 21Doctors  —  Entreprise healthcare software for GCC
-- **Senior AI Engineer** @ ViaLink — B2B automation platform (Kuwait)
-- **Gen AI Instructor** @ Camb AI — training Canada based Media professionals in Gen AI
-- **Founder** @ Promptiqa Labs — Building Dev tools and consulting entreprises 
-- **Lead AI Engineer** @ MedMinded — Entreprise RAG for hospitals 
-- **NLP Engineer** @ BV Lab — Knowledge graphs for healthcare, finance, supply chain
-- **Open Source** @ Ivy/Unify — ML framework transpilation (NumPy, PyTorch, TensorFlow)
+**Software and data:** Python, FastAPI, Django, React, Node.js, PostgreSQL, Neo4j, pgvector, Redis
 
-**Education:** BS Computer Science, American University of Beirut (full ride)
+**Infrastructure:** AWS, Azure OpenAI, Docker, CI/CD
 
----
+**Background:** B.S. Computer Science, American University of Beirut (MEPI Tomorrow's Leaders scholar). Engineering for Change Fellow; former Generative AI instructor at CAMB.AI.
 
-### Connect
+## Writing
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asmaahadir-81710a287)
-[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01279a0512b1788432).
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:asmaahadir@promptiqalabs.com)
-
+- [Evaluating AI agents beyond the final database state](https://www.linkedin.com/feed/update/urn:li:activity:7542584888638652416/) — reflections on τ-bench, policy compliance and consistency across repeated trials.
